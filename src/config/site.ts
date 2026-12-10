@@ -67,7 +67,7 @@ export const site: SiteConfig = {
   },
   contact: {
     email: '',
-    whatsapp: '',
+    whatsapp: '5535997014686',
     whatsappMessage: 'Olá! Vim pelo site da Alderige e gostaria de conversar sobre um projeto.',
   },
   social: {
